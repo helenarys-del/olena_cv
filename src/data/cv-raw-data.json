@@ -14,7 +14,7 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "Lorem",
+    "firstName": "LENA",
     "lastName": "Musterfrau",
     "jobTitle": "Junior Web Developer",
     "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
@@ -30,13 +30,25 @@
     {
       "label": "About",
       "href": "#about",
-      "confetti": { "emojis": ["✨"], "emojiSize": 15, "confettiNumber": 800 }
+      "confetti": {
+        "emojis": [
+          "✨"
+        ],
+        "emojiSize": 15,
+        "confettiNumber": 800
+      }
     },
     {
       "label": "Professional Experience",
       "href": "#professional-experience",
       "confetti": {
-        "confettiColors": ["#ff0a54", "#ff477e", "#ff7096", "#ff85a1", "#fbb1bd"],
+        "confettiColors": [
+          "#ff0a54",
+          "#ff477e",
+          "#ff7096",
+          "#ff85a1",
+          "#fbb1bd"
+        ],
         "confettiRadius": 6,
         "confettiNumber": 120
       }
@@ -44,12 +56,26 @@
     {
       "label": "Education",
       "href": "#education",
-      "confetti": { "emojis": ["📚", "🎓"], "emojiSize": 40, "confettiNumber": 40 }
+      "confetti": {
+        "emojis": [
+          "📚",
+          "🎓"
+        ],
+        "emojiSize": 40,
+        "confettiNumber": 40
+      }
     },
     {
       "label": "Key facts",
       "href": "#key-facts",
-      "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
+      "confetti": {
+        "emojis": [
+          "💡",
+          "⚡️",
+          "🗝️"
+        ],
+        "confettiNumber": 60
+      }
     }
   ],
   "experience": [
@@ -77,17 +103,45 @@
       "description": "HTML, CSS, JavaScript, and building a personal CV site."
     }
   ],
-  "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
-  "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Lorem ipsum"
+  ],
+  "softSkills": [
+    "Teamwork",
+    "Communication",
+    "Problem solving",
+    "Lorem ipsum"
+  ],
   "languages": [
-    { "name": "German", "level": "Native" },
-    { "name": "English", "level": "B2" }
+    {
+      "name": "German",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "B2"
+    }
   ],
   "generalInformation": [
-    { "label": "Nationality", "value": "Lorem ipsum" },
-    { "label": "Birthdate", "value": "1995-06-15" },
-    { "label": "Driving license", "value": "Class B" },
-    { "label": "Status", "value": "Lorem ipsum" }
+    {
+      "label": "Nationality",
+      "value": "Lorem ipsum"
+    },
+    {
+      "label": "Birthdate",
+      "value": "1995-06-15"
+    },
+    {
+      "label": "Driving license",
+      "value": "Class B"
+    },
+    {
+      "label": "Status",
+      "value": "Lorem ipsum"
+    }
   ],
   "cvDownload": {
     "heading": "Download my CV",
