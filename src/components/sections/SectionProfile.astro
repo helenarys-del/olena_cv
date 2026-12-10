@@ -9,7 +9,6 @@
  */
 import Card from '../shared/Card.astro';
 import ProfileContact from '../shared/ProfileContact.astro';
-import ProfileQuote from '../shared/ProfileQuote.astro';
 import type { ProfileProps as Props } from '../../types/cv';
 
 const { person, photo } = Astro.props;
@@ -21,9 +20,7 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 	<div class="profile-intro">
 		<h1 class="profile-name">{person.firstName} {person.lastName}</h1>
 		<p class="profile-title">{person.jobTitle}</p>
-		<Card fullWidth>
-			<ProfileQuote quote={person.quote} />
-		</Card>
+
 	</div>
 
 	<div class="profile-row">
@@ -38,7 +35,6 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 		<Card>
 			<ProfileContact
 				email={person.email}
-				phone={person.phone}
 				address={person.address}
 			/>
 		</Card>

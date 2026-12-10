@@ -21,7 +21,6 @@ export interface Person {
 	jobTitle: string;
 	quote: string;
 	email: string;
-	phone: string;
 	address: string;
 }
 
@@ -87,7 +86,6 @@ export interface ProfileProps {
 
 export interface ProfileContactProps {
 	email: string;
-	phone: string;
 	address: string;
 }
 

@@ -1,7 +1,7 @@
 {
   "cvLanguage": "en",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Olena Lytovska — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -14,13 +14,12 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "LENA",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
+    "firstName": "Olena",
+    "lastName": "Lytovska",
+    "jobTitle": "Software Tester / Project Manager",
     "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
-    "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "email": "helenarys@gmail.com",
+    "address": "8053 Graz"
   },
   "photo": {
     "src": "/images/me.png",
@@ -80,18 +79,46 @@
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Technical pre-qualification course “Coding and more”, Graz",
+      "company": "zam – Centre for Training Management",
+      "start": "2026-01",
+      "end": "present",
+      "description": "Course focusing on Python, databases (SQL queries), IT project and web management, and further development of C1-level German."
     },
     {
-      "role": "Retail Associate",
-      "company": "Shop AG",
-      "start": "2022-01",
-      "end": "2024-02",
-      "description": "Customer service and day-to-day team coordination."
+      "role": "SOFTWARE QUALITY ASSURANCE ENGINEER",
+      "company": "\nKNAPP · AG Hart bei Graz · Full-time",
+      "start": "2024-10",
+      "end": "2025-12",
+      "description": "Created test cases and performed system tests using a Linux-based simulator (Bash).\nReviewed design specifications, usability guidelines, and compliance with internal and legal requirements.\nDocumented defects, coordinated with development, product management, and engineering, and checked system stability after updates and bug fixes."
+    },
+    {
+      "role": "TEST",
+      "company": "\nBitmedia Ukraine · Ukraine / Remote",
+      "start": "2019-10",
+      "end": "2024-10",
+      "description": "Managed scope, schedules, budgets and quality for web and mobile app projects.\n Coordinated development teams, facilitated stand-ups and resolved impediments. \n Maintained the backlog and documented project plans, effort estimates and risks in Jira and Confluence."
+    },
+    {
+      "role": "SUPPORT MANAGER",
+      "company": "\nM.I.T e-Solutions · Graz",
+      "start": "2019-10",
+      "end": "2024-10",
+      "description": "Documented requirements and prioritised tickets in the GitLab backlog. Tracked milestones, coordinated bug fixes, and performed integration, system, and acceptance tests for web applications. Handled Rancher deployments."
+    },
+    {
+      "role": "PROJECT MANAGER / ACCOUNT MANAGER",
+      "company": "\nExadel · Ukraine",
+      "start": "2011-04",
+      "end": "2019-06",
+      "description": "Facilitated Scrum events. Created and analysed burndown and burnup charts. \nManaged client relationships and coordinated regular client meetings. Managed client invoices and monitored project delivery."
+    },
+    {
+      "role": "SUPPORT MANAGER",
+      "company": "\nM.I.T e-Solutions · Graz",
+      "start": "2009-12",
+      "end": "2024-10",
+      "description": "Acquired and supported clients, negotiated IT services, and coordinated budgets and service delivery. \nCreated marketing materials and company profiles."
     }
   ],
   "education": [

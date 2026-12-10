@@ -148,4 +148,5 @@ a:hover {
 	font-size: 1.4rem; /* section h2 */
 	color: var(--ink);
 	margin-bottom: 0;
+	white-space: pre-line;
 }
