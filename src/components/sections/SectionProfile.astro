@@ -1,18 +1,16 @@
+
 ---
 /**
  * Profile layout:
- * 1) Top (centered): name → job title → quote
+ * 1) Top (centered): name → job title
  * 2) Row: photo left, contact card right
- *
- * Edit person + photo in src/data/cv-raw-data.json.
- * Replace public/images/me.png (under 150 KB) and write a clear alt.
  */
 import Card from '../shared/Card.astro';
 import ProfileContact from '../shared/ProfileContact.astro';
 import type { ProfileProps as Props } from '../../types/cv';
 
 const { person, photo } = Astro.props;
-/* base (/astro-beginner-cv) must prefix public/ assets or the image 404s and alt text shows */
+
 const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.replace(/^\//, '')}`;
 ---
 
@@ -20,18 +18,21 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 	<div class="profile-intro">
 		<h1 class="profile-name">{person.firstName} {person.lastName}</h1>
 		<p class="profile-title">{person.jobTitle}</p>
-
 	</div>
 
 	<div class="profile-row">
-		{/* TODO: compress your photo under 150 KB and set a descriptive alt in cv-raw-data.json */}
-		<img
-			class="profile-photo"
-			src={photoSrc}
-			alt={photo.alt}
-			width="160"
-			height="160"
-		/>
+
+		<!-- Photo with shimmer effect -->
+		<div class="photo-shimmer">
+			<img
+				class="profile-photo"
+				src={photoSrc}
+				alt={photo.alt}
+				width="160"
+				height="160"
+			/>
+		</div>
+
 		<Card>
 			<ProfileContact
 				email={person.email}
@@ -48,7 +49,7 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 		gap: 1.5rem;
 	}
 
-	/* Top: name, job title, quote — centered */
+	/* Name and job title */
 	.profile-intro {
 		display: flex;
 		flex-direction: column;
@@ -67,17 +68,16 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 		font-family: var(--font-hand);
 		font-size: 1.85rem;
 		font-weight: 600;
-		color: var(--purple-text);
+		color: #803D56;
 		margin: 0;
 	}
 
-	/* :global — Card is a child component (layout sizing only; Card owns its flex) */
 	.profile-intro :global(.card) {
 		width: 100%;
 		text-align: center;
 	}
 
-	/* Row: photo left, contact card right */
+	/* Photo left, contact card right */
 	.profile-row {
 		display: flex;
 		flex-wrap: wrap;
@@ -86,31 +86,77 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 		width: 100%;
 	}
 
-	/* Card grows to fill the row beside the photo */
 	.profile-row :global(.card) {
 		flex: 1 1 12rem;
 	}
 
-	/* Keep photo under 150 KB (e.g. TinyPNG) and write a real alt in cv-raw-data.json */
+	/* Photo size, shape and border */
 	.profile-photo {
-		/* Photo border lives here (not in global CSS). Try --blue, --pink, … */
 		--photo-border: var(--purple);
 
-		width: 10rem;
-		height: 10rem;
+		width: 13rem;
+		height: 15rem;
 		object-fit: cover;
-		border-radius: 50%;
+		border-radius: 3%;
 		border: 2px solid var(--photo-border);
 		flex-shrink: 0;
 		background: var(--purple-soft);
+		display: block;
 	}
 
-	/* Phone: photo and contact stacked, both centered */
+	/* SHIMMER EFFECT — START */
+
+	.photo-shimmer {
+		position: relative;
+		overflow: hidden;
+		border-radius: 3%;
+		flex-shrink: 0;
+	}
+
+	.photo-shimmer::after {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: -100%;
+		width: 50%;
+		height: 100%;
+
+		background: linear-gradient(
+			120deg,
+			transparent,
+			rgba(255, 255, 255, 0.45),
+			transparent
+		);
+
+		transform: skewX(-20deg);
+		animation: shimmer 5s infinite;
+		pointer-events: none;
+	}
+
+	@keyframes shimmer {
+		0% {
+			left: -100%;
+		}
+
+		40%, 100% {
+			left: 150%;
+		}
+	}
+
+	/* Disable animation for reduced-motion preference */
+	@media (prefers-reduced-motion: reduce) {
+		.photo-shimmer::after {
+			animation: none;
+		}
+	}
+
+	/* SHIMMER EFFECT — END */
+
+	/* Mobile phone layout */
 	@media (max-width: 40rem) {
 		.profile-row {
 			flex-direction: column;
 			align-items: center;
-			/* Match .profile gap so space above/below the photo is equal */
 			gap: 1.5rem;
 		}
 

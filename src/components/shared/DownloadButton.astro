@@ -68,18 +68,11 @@ const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${file.replace(/
 			Lightest stop stays at #7a5aa0 (~5.5:1 with white).
 			Do not use --purple / --purple-soft here — too light for white text.
 		*/
-		color: #ffffff;
+		color:#3f231d;
 		/* Soft dark edge so letters stay clear on the shine. */
-		text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
+		text-shadow: 0 1px 1px #AD553F (0, 0, 0, 0.35);
 		/* Purple metallic shine (dark only — AA-safe with white text). */
-		background-image: linear-gradient(
-			160deg,
-			#3d2b54,
-			#5a4079,
-			#7a5aa0,
-			#5a4079,
-			#3d2b54
-		);
+		background-color:#FBE1D7;
 		/* Gradient fills the button. */
 		background-size: 100% 100%;
 		background-position: center;
@@ -105,15 +98,14 @@ const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${file.replace(/
 	/* Mouse hover or keyboard focus — invert: light purple + black text (AA). */
 	.download-button:hover,
 	.download-button:focus-visible {
-		color: #000000;
+		color: #AD553F;
 		text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
 		background-image: linear-gradient(
 			160deg,
-			#c4a8de,
-			#efe6f7,
-			#ffffff,
-			#efe6f7,
-			#c4a8de
+			#9F456B,
+			#C080A0,
+			#F8C8DC,
+			#C080A0,
 		);
 		background-size: 140% 140%;
 		border-color: var(--purple-text);

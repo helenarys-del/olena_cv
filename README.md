@@ -83,7 +83,7 @@ Each zone also notes when something belongs in a shared/global file instead (e.g
 │   │       ├── ProfileContact.astro
 │   │       ├── ProfileQuote.astro
 │   │       ├── Skills.astro
-│   │       ├── SoftSkills.astro
+│   │       ├── Softskills.astro
 │   │       ├── Languages.astro
 │   │       ├── GeneralInformation.astro
 │   │       └── DownloadButton.astro   ← PDF button exercise

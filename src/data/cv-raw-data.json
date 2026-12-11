@@ -9,7 +9,7 @@
     "education": "Education",
     "keyFacts": "Key facts",
     "skills": "Skills",
-    "softSkills": "Soft Skills",
+    "Softskills": "Softskills",
     "languages": "Languages",
     "generalInformation": "General Information"
   },
@@ -17,7 +17,7 @@
     "firstName": "Olena",
     "lastName": "Lytovska",
     "jobTitle": "Software Tester / Project Manager",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
+    "quote": "",
     "email": "helenarys@gmail.com",
     "address": "8053 Graz"
   },
@@ -26,6 +26,17 @@
     "alt": "Stylized avatar of Lorem Musterfrau, a woman with curly brown hair and round black glasses"
   },
   "navigationElement": [
+    {
+      "label": "Download",
+      "href": "#cv-download",
+      "confetti": {
+        "emojis": [
+          "✨"
+        ],
+        "emojiSize": 15,
+        "confettiNumber": 800
+      }
+    },
     {
       "label": "About",
       "href": "#about",
@@ -42,10 +53,8 @@
       "href": "#professional-experience",
       "confetti": {
         "confettiColors": [
-          "#ff0a54",
+          "#FBE1D7",
           "#ff477e",
-          "#ff7096",
-          "#ff85a1",
           "#fbb1bd"
         ],
         "confettiRadius": 6,
@@ -87,13 +96,13 @@
     },
     {
       "role": "SOFTWARE QUALITY ASSURANCE ENGINEER",
-      "company": "\nKNAPP · AG Hart bei Graz · Full-time",
+      "company": "\nKNAPP AG · Hart bei Graz · Full-time",
       "start": "2024-10",
       "end": "2025-12",
       "description": "Created test cases and performed system tests using a Linux-based simulator (Bash).\nReviewed design specifications, usability guidelines, and compliance with internal and legal requirements.\nDocumented defects, coordinated with development, product management, and engineering, and checked system stability after updates and bug fixes."
     },
     {
-      "role": "TEST",
+      "role": "IT-PROJECT MANAGER",
       "company": "\nBitmedia Ukraine · Ukraine / Remote",
       "start": "2019-10",
       "end": "2024-10",
@@ -102,72 +111,107 @@
     {
       "role": "SUPPORT MANAGER",
       "company": "\nM.I.T e-Solutions · Graz",
-      "start": "2019-10",
-      "end": "2024-10",
-      "description": "Documented requirements and prioritised tickets in the GitLab backlog. Tracked milestones, coordinated bug fixes, and performed integration, system, and acceptance tests for web applications. Handled Rancher deployments."
+      "start": "2022-07",
+      "end": "2024-09",
+      "description": "Documented requirements and prioritised tickets in the GitLab backlog. \nTracked milestones, coordinated bug fixes, and performed integration, system, and acceptance tests for web applications. \nHandled Rancher deployments."
     },
     {
       "role": "PROJECT MANAGER / ACCOUNT MANAGER",
-      "company": "\nExadel · Ukraine",
+      "company": "\nExadel ·  Ukraine",
       "start": "2011-04",
       "end": "2019-06",
       "description": "Facilitated Scrum events. Created and analysed burndown and burnup charts. \nManaged client relationships and coordinated regular client meetings. Managed client invoices and monitored project delivery."
     },
     {
-      "role": "SUPPORT MANAGER",
-      "company": "\nM.I.T e-Solutions · Graz",
+      "role": "SALES MANAGER and ACCOUNT MANAGER",
+      "company": "\nPolysource-IT · Ukraine",
       "start": "2009-12",
-      "end": "2024-10",
+      "end": "2011-04",
       "description": "Acquired and supported clients, negotiated IT services, and coordinated budgets and service delivery. \nCreated marketing materials and company profiles."
+    },
+    {
+      "role": "SALES MANAGER and HR MANAGER",
+      "company": "\nCircle Development / Envion Software · Ukraine",
+      "start": "2009-11",
+      "end": "2007-05",
+      "description": "Sold IT services and recruited IT specialists."
     }
   ],
   "education": [
     {
-      "degree": "Web Development Course",
-      "school": "Digitalhilfe Academy",
-      "start": "2025-01",
-      "end": "2025-06",
-      "description": "HTML, CSS, JavaScript, and building a personal CV site."
+      "degree": "Online preparation course for “ISTQB® Certified Tester Foundation Level (CTFL)” certification",
+      "school": "QaLight",
+      "start": "2026-12",
+      "end": "2027-01",
+      "description": ""
+    },
+    {
+      "degree": "Master’s Programme in Computer Engineering and Programming",
+      "school": "National Technical University “Kharkiv Polytechnic Institute”, \nKharkiv, Ukraine",
+      "start": "2026-09",
+      "end": "2027-12",
+      "description": "Part-time distance learning"
+    },
+    {
+      "degree": "Project Management Course",
+      "school": "\nComenius Akademie, Graz",
+      "start": "2023-07",
+      "end": "2024-02",
+      "description": "Distance learning"
+    },
+    {
+      "degree": "Associate Degree in International Business Administration",
+      "school": "\nNational Technical University “Kharkiv Polytechnic Institute”, \nKharkiv, Ukraine",
+      "start": "2006-09",
+      "end": "2009-02",
+      "description": "Postgraduate university programme"
+    },
+    {
+      "degree": "Master of Arts (M.A.) and Bachelor of Arts (B.A.) in Linguistics with Major English and German",
+      "school": "\nNational Technical University “Kharkiv Polytechnic Institute”, \nKharkiv, Ukraine",
+      "start": "2000-09",
+      "end": "2005-07",
+      "description": "Qualification: Philologist, Teacher of English Language and Literature, German Language, Translator/Interpreter of English and German Languages"
     }
   ],
   "skills": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "Lorem ipsum"
+    "Jira and Confluence",
+    "GitLab and Rancher",
+    "Linux / Bash",
+    "MS Office"
   ],
-  "softSkills": [
+  "SoftSkills": [
     "Teamwork",
     "Communication",
     "Problem solving",
-    "Lorem ipsum"
+    "Critical thinking"
   ],
   "languages": [
     {
       "name": "German",
-      "level": "Native"
+      "level": "C1"
     },
     {
       "name": "English",
-      "level": "B2"
+      "level": "fluent, qualified English teacher"
+    },
+    {
+      "name": "Russian",
+      "level": "native"
+    },
+    {
+      "name": "Ukrainian",
+      "level": "native"
     }
   ],
   "generalInformation": [
     {
-      "label": "Nationality",
-      "value": "Lorem ipsum"
-    },
-    {
       "label": "Birthdate",
-      "value": "1995-06-15"
+      "value": "1983-06-21"
     },
     {
       "label": "Driving license",
       "value": "Class B"
-    },
-    {
-      "label": "Status",
-      "value": "Lorem ipsum"
     }
   ],
   "cvDownload": {
