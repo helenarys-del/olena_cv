@@ -34,7 +34,7 @@
           "✨"
         ],
         "emojiSize": 15,
-        "confettiNumber": 800
+        "confettiNumber": 350
       }
     },
     {
@@ -45,7 +45,7 @@
           "✨"
         ],
         "emojiSize": 15,
-        "confettiNumber": 800
+        "confettiNumber": 350
       }
     },
     {
@@ -57,8 +57,8 @@
           "#ff477e",
           "#fbb1bd"
         ],
-        "confettiRadius": 6,
-        "confettiNumber": 120
+        "confettiRadius": 14,
+        "confettiNumber": 150
       }
     },
     {
@@ -69,8 +69,8 @@
           "📚",
           "🎓"
         ],
-        "emojiSize": 40,
-        "confettiNumber": 40
+        "emojiSize": 30,
+        "confettiNumber": 85
       }
     },
     {
@@ -82,7 +82,8 @@
           "⚡️",
           "🗝️"
         ],
-        "confettiNumber": 60
+        "emojiSize": 40,
+        "confettiNumber": 85
       }
     }
   ],
