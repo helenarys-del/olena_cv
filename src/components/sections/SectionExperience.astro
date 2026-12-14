@@ -16,9 +16,8 @@ const { title, items } = Astro.props;
 		{
 			items.map((job) => (
 				<li class="experience-item">
-					<h4 class="experience-role">
-						{job.role} · {job.company}
-					</h4>
+					<h4 class="experience-role">{job.role}</h4>
+					<h5 class="experience-company">{job.company}</h5>
 					<p class="experience-meta">
 						{job.start} – {job.end}
 					</p>
@@ -46,7 +45,7 @@ const { title, items } = Astro.props;
 		gap: var(--space);
 	}
 
-	/* Item stack: role, dates, description */
+	/* Item stack: role, company, dates, description */
 	.experience-item {
 		display: flex;
 		flex-direction: column;
@@ -56,7 +55,13 @@ const { title, items } = Astro.props;
 	.experience-role {
 		font-size: 1.15rem; /* h4 — a bit smaller than h2 section titles */
 		margin: 0;
-		white-space: pre-line;
+	}
+
+	.experience-company {
+		font-family: var(--font-title);
+		font-size: 1.1rem;
+		font-weight: 700;
+		margin: 0;
 	}
 
 	.experience-meta {
