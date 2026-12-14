@@ -18,6 +18,21 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 	<div class="profile-intro">
 		<h1 class="profile-name">{person.firstName} {person.lastName}</h1>
 		<p class="profile-title">{person.jobTitle}</p>
+		
+			<Card>
+				<div class="certificate-box">
+					<p>Sr-Projektmanagerin-Zertifikat<br/>(IPMA®Level B)<br/><a href="https://ipma.world/ipma-certification/4lc/database-of-certified-professionals/">Nr. UPMA B.04.00039 </a>
+</p>
+<p>telc Deutsch C1 · Sprache und Kultur, Graz · telc-6aEqxFh
+</p>
+<p>Professional Scrum Master I (PSM I) · Scrum.org · Nr. 1276912</p>
+</div>
+
+
+
+				
+			</Card>
+		
 	</div>
 
 	<div class="profile-row">
@@ -166,5 +181,8 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 			align-items: center;
 			justify-content: center;
 		}
+	}
+	.certificate-box{
+		width: 100%;
 	}
 </style>
